@@ -1,0 +1,40 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# West workspace state
+.west/
+
+# Zephyr source trees (west-managed)
+zephyr/
+modules/
+bootloader/
+tools/
+
+# Build outputs
+build/
+builds/
+twister-out/
+
+# CMake / Ninja artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Test/server runtime artifacts
+*.log
+*.bin
+*.elf
+*.exe
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
