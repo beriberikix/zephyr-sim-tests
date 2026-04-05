@@ -74,7 +74,7 @@ is_qemu_board() {
 
 echo "=== Cleaning previous build artifacts ==="
 rm -rf builds
-mkdir -p builds
+mkdir -p builds artifacts
 
 for app in "${all_apps[@]}"; do
   for board in "${boards[@]}"; do
@@ -94,6 +94,26 @@ for app in "${all_apps[@]}"; do
 
     echo "=== Building ${app} for ${board} ==="
     west build -b "$board" -d "$build_dir" "apps/$app"
+
+    # Copy useful build artifacts with descriptive names
+    zephyr_dir="${build_dir}/zephyr"
+    artifact_prefix="artifacts/${app}-${board_slug}"
+
+    if [[ -f "${zephyr_dir}/zephyr.elf" ]]; then
+      cp "${zephyr_dir}/zephyr.elf" "${artifact_prefix}.elf"
+    fi
+
+    if [[ -f "${zephyr_dir}/zephyr.exe" ]]; then
+      cp "${zephyr_dir}/zephyr.exe" "${artifact_prefix}.exe"
+    fi
+
+    if [[ -f "${zephyr_dir}/zephyr.bin" ]]; then
+      cp "${zephyr_dir}/zephyr.bin" "${artifact_prefix}.bin"
+    fi
+
+    if [[ -f "${zephyr_dir}/zephyr.map" ]]; then
+      cp "${zephyr_dir}/zephyr.map" "${artifact_prefix}.map"
+    fi
   done
 done
 

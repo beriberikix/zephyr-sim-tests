@@ -15,6 +15,7 @@ tools/
 # Build outputs
 build/
 builds/
+artifacts/
 twister-out/
 
 # CMake / Ninja artifacts
