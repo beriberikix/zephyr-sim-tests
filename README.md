@@ -46,3 +46,4 @@ where `/` in board names is replaced with `_`.
 - Tier 3 (native_sim options): `rt_timing`, `seed_rng`, `rtc_check`, `testargs_echo`
 - Tier 4 (networking): `tcp_echo_server`, `net_disabled`
 - Tier 5 (QEMU): `qemu_basic`, `qemu_smp`, `qemu_gdb_halt`
+- Tier 6 (interactive shell): `shell_basic` (serial shell with a simple `ping` command)

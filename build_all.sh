@@ -36,6 +36,7 @@ all_apps=(
   "qemu_basic"
   "qemu_smp"
   "qemu_gdb_halt"
+  "shell_basic"
 )
 
 native_only_apps=(
@@ -45,6 +46,7 @@ native_only_apps=(
   "testargs_echo"
   "tcp_echo_server"
   "net_disabled"
+  "shell_basic"
 )
 
 qemu_only_apps=(
