@@ -32,6 +32,7 @@ all_apps=(
   "rtc_check"
   "testargs_echo"
   "tcp_echo_server"
+  "tcp_echo_client"
   "net_disabled"
   "qemu_basic"
   "qemu_smp"
@@ -45,6 +46,7 @@ native_only_apps=(
   "rtc_check"
   "testargs_echo"
   "tcp_echo_server"
+  "tcp_echo_client"
   "net_disabled"
   "shell_basic"
 )
